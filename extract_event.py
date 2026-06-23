@@ -90,12 +90,3 @@ def extract_event(image_path):
 
     # Convert to Python dictionary and return
     return json.loads(result)
-
-
-# result = extract_event("test_images/tag_sale.png")
-
-# print(result)
-
-# # Optional: convert to Python dict
-# event_data = json.loads(result)
-# print(event_data)

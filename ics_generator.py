@@ -60,7 +60,7 @@ def to_event_object(event: dict) -> Event:
             "%Y-%m-%d %H:%M"
         ).replace(tzinfo=tz)
 
-    # 🚨 safety guard (prevents your exact crash)
+    # safe guard to prevent end before start errors
     if end <= start:
         end = start + default_duration
 
